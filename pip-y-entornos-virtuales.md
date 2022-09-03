@@ -1,7 +1,3 @@
-## Qué es un interprete
-
-Es un programa que coge otro programa y lo ejecuta.
-
 ## Donde está instalado Python
 
 * En linux/mac: `/usr/bin/python*`
