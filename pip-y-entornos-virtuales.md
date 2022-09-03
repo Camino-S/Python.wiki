@@ -65,9 +65,16 @@ Para tener multiples versiones de un mismo paquete
 
     Para instalar pyenv puedes usar Homebrew en MacOS, ejecutando -> `brew install pyenv`
 
-* La buena: pipenv
+* La buena: [pipenv](https://pipenv-es.readthedocs.io/es/latest/basics.html)
 
     Para instalar en Mac -> `brew install pipenv`
 
-    p
+    `pipenv shell` para crear el proyecto y entrar
+
+    `exit` para salir
+
+    `pipenv install -e git+https://github.com/requests/requests.git#egg=requests`
+
+
+
 
