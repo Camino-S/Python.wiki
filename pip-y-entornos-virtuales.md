@@ -30,3 +30,44 @@ Dentro del interprete de Python para buscar ayuda de una librería
 `help(nombre_modulo.nombre_metodo)`
 
 ## Buscar paquetes: [pypi.org](pypi.org)
+
+***
+
+## Entornos vituales
+
+Para tener multiples versiones de un mismo paquete
+
+* La fea pero funciona
+
+    OpenBootcamp (Curso Python, tema 2) -> dentro de la carpeta donde quiero tener el entorno virtual: virtualenv nombre_entorno -> `virtualenv clase_1`
+
+    virtualenv hay que instalarlo con pip3 -> `pip3 install virtualenv`
+
+    activar el entorno virtual -> `source clase_1/bin/activate`
+
+    salir del entorno virtual -> `deactivate`
+
+    Ed.Team (Curso de Django, clase Desarrollo web con Django) -> dentro de la carpeta donde quiero tener el entorno virtual:
+
+    `python3 -m venv clase_1`
+
+    activar el entorno virtual -> `. clase_1/bin/activate`
+
+    salir del entorno virtual -> `deactivate`
+
+    **PARA ELIMINAR EL ENTORNO QUITAR EL DIRECTORIO CON TODO SU CONTENIDO** `rm -r clase_openbootcamp`
+
+* La mala pyenv: administración simple de versiones de Python. [Más información](https://medium.com/dottech/c%C3%B3mo-gestionar-tus-proyectos-python-con-pyenv-y-poetry-de66e2433a6b)
+
+    pyenv es una herramienta que permite instalar diferentes versiones de Python y cambiar entre ellas según los requerimientos del proyecto en el que se esté trabajando. 
+
+    Es un fork de rbenv y ruby-build que fue modificado para Python. 
+
+    Para instalar pyenv puedes usar Homebrew en MacOS, ejecutando -> `brew install pyenv`
+
+* La buena: pipenv
+
+    Para instalar en Mac -> `brew install pipenv`
+
+    p
+
