@@ -37,7 +37,7 @@ Dentro del interprete de Python para buscar ayuda de una librería
 
 Para tener multiples versiones de un mismo paquete
 
-* La fea pero funciona
+### La fea pero funciona
 
     OpenBootcamp (Curso Python, tema 2) -> dentro de la carpeta donde quiero tener el entorno virtual: virtualenv nombre_entorno -> `virtualenv clase_1`
 
@@ -57,7 +57,7 @@ Para tener multiples versiones de un mismo paquete
 
     **PARA ELIMINAR EL ENTORNO QUITAR EL DIRECTORIO CON TODO SU CONTENIDO** `rm -r clase_openbootcamp`
 
-* La mala pyenv: administración simple de versiones de Python. [Más información](https://medium.com/dottech/c%C3%B3mo-gestionar-tus-proyectos-python-con-pyenv-y-poetry-de66e2433a6b)
+### La mala pyenv: administración simple de versiones de Python. [Más información](https://medium.com/dottech/c%C3%B3mo-gestionar-tus-proyectos-python-con-pyenv-y-poetry-de66e2433a6b)
 
     pyenv es una herramienta que permite instalar diferentes versiones de Python y cambiar entre ellas según los requerimientos del proyecto en el que se esté trabajando. 
 
@@ -65,7 +65,7 @@ Para tener multiples versiones de un mismo paquete
 
     Para instalar pyenv puedes usar Homebrew en MacOS, ejecutando -> `brew install pyenv`
 
-* La buena: [pipenv](https://pipenv-es.readthedocs.io/es/latest/basics.html)
+### La buena: [pipenv](https://pipenv-es.readthedocs.io/es/latest/basics.html)
 
     Para instalar en Mac -> `brew install pipenv`
 
