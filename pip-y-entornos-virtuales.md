@@ -43,7 +43,7 @@ Para tener multiples versiones de un mismo paquete
 
     virtualenv hay que instalarlo con pip3 -> `pip3 install virtualenv`
 
-    activar el entorno virtual -> `source clase_1/bin/activate`
+    activar el entorno virtual -> `source clase_1/bin/activate` -> desde carpeta raíz "source ruta_a_activate_entorno"
 
     salir del entorno virtual -> `deactivate`
 
