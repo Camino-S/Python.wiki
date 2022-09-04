@@ -1,4 +1,4 @@
-Lo comandos de [pip](https://pypi.org/project/pip/) son comandos compatibles con pipenv, la diferencia de uso es que pipenv se utiliza cuando estas dentro de la carpeta de entorno virtual sin ejecutar y pip cuando estás ejecutando el entorno.
+Los comandos de [pip](https://pypi.org/project/pip/) son comandos compatibles con pipenv, la diferencia de uso es que pipenv se utiliza cuando estas dentro de la carpeta de entorno virtual sin ejecutar y pip cuando estás ejecutando el entorno.
 
 ~~~
 Usage:
