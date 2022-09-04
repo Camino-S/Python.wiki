@@ -1,6 +1,7 @@
 ## Donde está instalado Python
 
 * En linux/mac: `/usr/bin/python*`
+
 *
 
 ## Que version es
@@ -33,78 +34,66 @@ Dentro del interprete de Python para buscar ayuda de una librería
 
 ***
 
-## Entornos vituales
+## Listado de comandos pip
 
-Para tener multiples versiones de un mismo paquete
+Los comandos de [pip](https://pypi.org/project/pip/) son comandos compatibles con pipenv, la diferencia de uso es que pipenv se utiliza cuando estas dentro de la carpeta de entorno virtual sin ejecutar y pip cuando estás ejecutando el entorno.
 
-### La fea pero funciona
+~~~
+Usage:
+ 
+    pip <command> [options]
 
-OpenBootcamp (Curso Python, tema 2) -> dentro de la carpeta donde quiero tener el entorno virtual: virtualenv nombre_entorno -> `virtualenv clase_1`
+Commands:
+  install                     Install packages.
+  download                    Download packages.
+  uninstall                   Uninstall packages.
+  freeze                      Output installed packages in requirements format.
+  inspect                     Inspect the python environment.
+  list                        List installed packages.
+  show                        Show information about installed packages.
+  check                       Verify installed packages have compatible dependencies.
+  config                      Manage local and global configuration.
+  search                      Search PyPI for packages.
+  cache                       Inspect and manage pip's wheel cache.
+  index                       Inspect information available from package indexes.
+  wheel                       Build wheels from your requirements.
+  hash                        Compute hashes of package archives.
+  completion                  A helper command used for command completion.
+  debug                       Show information useful for debugging.
+  help                        Show help for commands.
+~~~~
 
-virtualenv hay que instalarlo con pip3 -> `pip3 install virtualenv`
-
-activar el entorno virtual -> `source clase_1/bin/activate` -> desde carpeta raíz "source ruta_a_activate_entorno"
-
-salir del entorno virtual -> `deactivate`
-
-Ed.Team (Curso de Django, clase Desarrollo web con Django) -> dentro de la carpeta donde quiero tener el entorno virtual:
-
-`python3 -m venv clase_1`
-
-activar el entorno virtual -> `. clase_1/bin/activate`
-
-salir del entorno virtual -> `deactivate`
-
-**PARA ELIMINAR EL ENTORNO QUITAR EL DIRECTORIO CON TODO SU CONTENIDO** `rm -r clase_openbootcamp`
-
-
-***
-
-
-### La mala pyenv: administración simple de versiones de Python. [Más información](https://medium.com/dottech/c%C3%B3mo-gestionar-tus-proyectos-python-con-pyenv-y-poetry-de66e2433a6b)
-
-pyenv es una herramienta que permite instalar diferentes versiones de Python y cambiar entre ellas según los requerimientos del proyecto en el que se esté trabajando. 
-
-Es un fork de rbenv y ruby-build que fue modificado para Python. 
-
-Para instalar pyenv puedes usar Homebrew en MacOS, ejecutando -> `brew install pyenv`
-
-***
-
-***
-
-### La buena: [pipenv](https://pipenv-es.readthedocs.io/es/latest/basics.html)
-
-[Documentación adicional](https://pipenv-es.readthedocs.io/es/latest/basics.html)
-
-Para instalar en Mac -> `brew install pipenv`
-    
-Para instalar en Windows-> `pip install pipenv`
-
-Dentro de la carpeta en la que queremos crear el entorno virtual
-
-`pipenv shell` para crear el proyecto y entrar
-
-`exit` para salir
-
-Para instalar paquetes dentro de la carpeta del entorno-> `pipenv install nombre_paquete`. El detecta que está en un entorno virtual y lo instala solo para este entorno.
-
-Para instalar una version concreta de un paquete
-
-`pipenv install flask==0.12.1`
-
-Para desinstalar
-
-`pipenv uninstall paquete`
-
-Para instalar librería desde repositorio en github
-
-`pipenv install -e git+https://github.com/requests/requests.git#egg=requests`
-
-Pipfile.lock archivo en formato json que sirve para lo mismo que el requirements del pip (o requisitos)
-
-`pipenv lock` es usado para crear Pipfile.lock, el cual declara todas las dependencias (y subdependencias) de tu proyecto, sus ultimas versiones, y el actual hash de los archivos descargados. Esto asegura repetibles, y mas importantes deterministas builds.
-
-PARA COMPROBAR LA SEGURIDAD DE UNA LIBRERIA `pipenv check`
+~~~~
+General Options:
+  -h, --help                  Show help.
+  --debug                     Let unhandled exceptions propagate outside the main subroutine, instead of logging them to stderr.
+  --isolated                  Run pip in an isolated mode, ignoring environment variables and user configuration.
+  --require-virtualenv        Allow pip to only run in a virtual environment; exit with an error otherwise.
+  -v, --verbose               Give more output. Option is additive, and can be used up to 3 times.
+  -V, --version               Show version and exit.
+  -q, --quiet                 Give less output. Option is additive, and can be used up to 3 times (corresponding to WARNING,
+                              ERROR, and CRITICAL logging levels).
+  --log <path>                Path to a verbose appending log.
+  --no-input                  Disable prompting for input.
+  --proxy <proxy>             Specify a proxy in the form scheme://[user:passwd@]proxy.server:port.
+  --retries <retries>         Maximum number of retries each connection should attempt (default 5 times).
+  --timeout <sec>             Set the socket timeout (default 15 seconds).
+  --exists-action <action>    Default action when a path already exists: (s)witch, (i)gnore, (w)ipe, (b)ackup, (a)bort.
+  --trusted-host <hostname>   Mark this host or host:port pair as trusted, even though it does not have valid or any HTTPS.
+  --cert <path>               Path to PEM-encoded CA certificate bundle. If provided, overrides the default. See 'SSL Certificate
+                              Verification' in pip documentation for more information.
+  --client-cert <path>        Path to SSL client certificate, a single file containing the private key and the certificate in PEM
+                              format.
+  --cache-dir <dir>           Store the cache data in <dir>.
+  --no-cache-dir              Disable the cache.
+  --disable-pip-version-check
+                              Don't periodically check PyPI to determine whether a new version of pip is available for download.
+                              Implied with --no-index.
+  --no-color                  Suppress colored output.
+  --no-python-version-warning
+                              Silence deprecation warnings for upcoming unsupported Pythons.
+  --use-feature <feature>     Enable new functionality, that may be backward incompatible.
+  --use-deprecated <feature>  Enable deprecated functionality, that will be removed in the future.
+~~~~
 
 
