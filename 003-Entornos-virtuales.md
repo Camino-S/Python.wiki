@@ -1,8 +1,10 @@
-## Entornos vituales
+## Entornos virtuales
 
 Para tener multiples versiones de un mismo paquete
 
 ### La fea pero funciona
+
+* Usando una librería no estándar (virtualenv)
 
 OpenBootcamp (Curso Python, tema 2) -> dentro de la carpeta donde quiero tener el entorno virtual: virtualenv nombre_entorno -> `virtualenv clase_1`
 
@@ -11,6 +13,8 @@ virtualenv hay que instalarlo con pip3 -> `pip3 install virtualenv`
 activar el entorno virtual -> `source clase_1/bin/activate` -> desde carpeta raíz "source ruta_a_activate_entorno"
 
 salir del entorno virtual -> `deactivate`
+
+* Usando una librería estándar (venv)
 
 Ed.Team (Curso de Django, clase Desarrollo web con Django) -> dentro de la carpeta donde quiero tener el entorno virtual:
 
@@ -71,3 +75,9 @@ Pipfile.lock archivo en formato json que sirve para lo mismo que el requirements
 `pipenv lock` es usado para crear Pipfile.lock, el cual declara todas las dependencias (y subdependencias) de tu proyecto, sus ultimas versiones, y el actual hash de los archivos descargados. Esto asegura repetibles, y mas importantes deterministas builds.
 
 PARA COMPROBAR LA SEGURIDAD DE UNA LIBRERIA `pipenv check`
+
+Pero hay mas maneras de crear entornos virtuales.
+
+## Documentación adicional
+
+[¿Cuál es la diferencia entre venv, pyvenv, pyenv, virtualenv, virtualenvwrapper, pipenv, etc.?](https://ajaxhispano.com/ask/cual-es-la-diferencia-entre-venv-pyvenv-pyenv-virtualenv-virtualenvwrapper-pipenv-etc-20/) de AjaxHispano
