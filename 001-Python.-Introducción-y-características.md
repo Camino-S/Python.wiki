@@ -1,7 +1,11 @@
+#Que es Python
+
+Lenguaje de programación interpretado que inventó Guido Van Rossum en 1992. Hay multiples formas de llamarlo y todas tiene algo diferente (Cython, Jython). Varía la implementación que tiene hecha. 
+
 # Características
 * Lenguaje de alto nivel. Gramática sencilla, clara y muy legible.
 * Tipado dinámico (no hay que decir de antemano que tipo de variable es) y fuerte (diferencia entre los distintos tipos de variables)
-* Orientado a objetos
+* Orientado a objetos aunque también va declarativa
     * Sobrecarga de constructores. Herencia múltiple. Encapsulación. Interfaces. Polimorfismo
 * Código abierto
 * Librería estándar muy amplia
